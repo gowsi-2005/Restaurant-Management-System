@@ -126,3 +126,4 @@ def payments(request):
         'payments': payments
     })
 
+# Customer search feature development
